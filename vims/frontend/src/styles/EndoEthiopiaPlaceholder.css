@@ -1,0 +1,63 @@
+/* Temporary CSS placeholder for Endo Ethiopia background */
+.endo-ethiopia-placeholder {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.endo-ethiopia-placeholder::before {
+  content: '';
+  position: absolute;
+  width: 60%;
+  height: 70%;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 80 C60 75, 80 70, 110 65 L150 60 C190 58, 230 55, 270 52 L310 50 C350 48, 390 55, 420 65 L440 75 C455 85, 465 100, 470 120 L475 140 C478 160, 480 180, 485 200 L490 220 C495 240, 500 260, 495 280 L490 300 C485 320, 475 335, 460 345 L440 355 C420 365, 395 370, 370 375 L345 380 C320 385, 295 390, 270 395 L245 400 C220 405, 195 410, 170 415 L145 420 C120 425, 95 420, 75 410 L55 400 C40 390, 30 375, 25 355 L20 335 C15 315, 12 295, 10 275 L8 255 C6 235, 5 215, 7 195 L10 175 C13 155, 18 135, 25 115 L35 95 C40 85, 45 82, 50 80 Z' fill='white' fill-opacity='0.15'/%3E%3C/svg%3E") center/contain no-repeat;
+  opacity: 0.3;
+}
+
+.endo-ethiopia-text {
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 2;
+}
+
+.endo-ethiopia-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.endo-text {
+  color: #22c55e; /* Green */
+}
+
+.ethiopia-text {
+  background: linear-gradient(45deg, #fbbf24, #ef4444); /* Yellow to Red */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.silhouette {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 200px;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='black'%3E%3Cellipse cx='80' cy='60' rx='25' ry='35'/%3E%3Cellipse cx='120' cy='80' rx='15' ry='25'/%3E%3Cpath d='M60 90 Q80 85 100 90 Q120 95 140 90 L140 180 Q100 185 60 180 Z'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .endo-ethiopia-text h1 {
+    font-size: 2rem;
+  }
+}

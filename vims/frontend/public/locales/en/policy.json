@@ -1,0 +1,82 @@
+{
+  "policy": {
+    "title": "Insurance Policy",
+    "policies": "Policies",
+    "myPolicies": "My Policies",
+    "policyNumber": "Policy Number",
+    "policyHolder": "Policy Holder",
+    "coverage": "Coverage",
+    "premium": "Premium",
+    "deductible": "Deductible",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "expiryDate": "Expiry Date",
+    "renewalDate": "Renewal Date",
+    "issueDate": "Issue Date",
+    "effectiveDate": "Effective Date",
+    "policyType": "Policy Type",
+    "coverageType": "Coverage Type",
+    "insuranceCompany": "Insurance Company",
+    "agent": "Agent",
+    "beneficiary": "Beneficiary",
+    "terms": "Terms and Conditions",
+    "exclusions": "Exclusions",
+    "limits": "Coverage Limits"
+  },
+  "coverage": {
+    "comprehensive": "Comprehensive",
+    "collision": "Collision",
+    "liability": "Liability",
+    "thirdParty": "Third Party",
+    "fire": "Fire and Theft",
+    "medical": "Medical Coverage",
+    "uninsured": "Uninsured Motorist",
+    "roadside": "Roadside Assistance",
+    "rental": "Rental Car Coverage",
+    "gap": "GAP Coverage"
+  },
+  "status": {
+    "active": "Active",
+    "expired": "Expired",
+    "cancelled": "Cancelled",
+    "suspended": "Suspended",
+    "pending": "Pending",
+    "renewal": "Renewal Due",
+    "lapsed": "Lapsed"
+  },
+  "actions": {
+    "viewPolicy": "View Policy",
+    "downloadPolicy": "Download Policy",
+    "renewPolicy": "Renew Policy",
+    "cancelPolicy": "Cancel Policy",
+    "updatePolicy": "Update Policy",
+    "fileClaim": "File Claim",
+    "makePayment": "Make Payment",
+    "viewClaims": "View Claims",
+    "contactAgent": "Contact Agent",
+    "requestQuote": "Request Quote",
+    "addVehicle": "Add Vehicle",
+    "removeVehicle": "Remove Vehicle"
+  },
+  "forms": {
+    "createPolicy": "Create New Policy",
+    "editPolicy": "Edit Policy",
+    "renewPolicy": "Renew Policy",
+    "vehicleInfo": "Vehicle Information",
+    "personalInfo": "Personal Information",
+    "coverageOptions": "Coverage Options",
+    "paymentInfo": "Payment Information",
+    "reviewSubmit": "Review and Submit"
+  },
+  "messages": {
+    "policyCreated": "Policy created successfully",
+    "policyUpdated": "Policy updated successfully",
+    "policyRenewed": "Policy renewed successfully",
+    "policyCancelled": "Policy cancelled successfully",
+    "paymentProcessed": "Payment processed successfully",
+    "expiringWarning": "Your policy is expiring soon",
+    "renewalReminder": "Time to renew your policy",
+    "paymentDue": "Payment is due",
+    "paymentOverdue": "Payment is overdue"
+  }
+}

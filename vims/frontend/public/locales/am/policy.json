@@ -1,0 +1,82 @@
+{
+  "policy": {
+    "title": "የኢንሹራንስ ፖሊሲ",
+    "policies": "ፖሊሲዎች",
+    "myPolicies": "የእኔ ፖሊሲዎች",
+    "policyNumber": "የፖሊሲ ቁጥር",
+    "policyHolder": "የፖሊሲ ባለቤት",
+    "coverage": "ሽፋን",
+    "premium": "ፕሪሚየም",
+    "deductible": "ተቀናሽ",
+    "startDate": "የመጀመሪያ ቀን",
+    "endDate": "የመጨረሻ ቀን",
+    "expiryDate": "የማለቂያ ቀን",
+    "renewalDate": "የመታደስ ቀን",
+    "issueDate": "የመውጫ ቀን",
+    "effectiveDate": "የሚሰራበት ቀን",
+    "policyType": "የፖሊሲ አይነት",
+    "coverageType": "የሽፋን አይነት",
+    "insuranceCompany": "የኢንሹራንስ ኩባንያ",
+    "agent": "ወኪል",
+    "beneficiary": "ተጠቃሚ",
+    "terms": "ውሎች እና ሁኔታዎች",
+    "exclusions": "ማግለያዎች",
+    "limits": "የሽፋን ገደቦች"
+  },
+  "coverage": {
+    "comprehensive": "ሁሉንም አቀፍ",
+    "collision": "ግጭት",
+    "liability": "ተጠያቂነት",
+    "thirdParty": "ሶስተኛ ወገን",
+    "fire": "እሳት እና ስርቆት",
+    "medical": "የህክምና ሽፋን",
+    "uninsured": "ያልተሸፈነ ሹፌር",
+    "roadside": "የመንገድ ዳር እርዳታ",
+    "rental": "የኪራይ መኪና ሽፋን",
+    "gap": "ጋፕ ሽፋን"
+  },
+  "status": {
+    "active": "ንቁ",
+    "expired": "የጊዜው ያለፈ",
+    "cancelled": "የተሰረዘ",
+    "suspended": "የታገደ",
+    "pending": "በመጠባበቅ ላይ",
+    "renewal": "መታደስ ያለበት",
+    "lapsed": "የቆመ"
+  },
+  "actions": {
+    "viewPolicy": "ፖሊሲ ተመልከት",
+    "downloadPolicy": "ፖሊሲ አውርድ",
+    "renewPolicy": "ፖሊሲ አድስ",
+    "cancelPolicy": "ፖሊሲ ሰርዝ",
+    "updatePolicy": "ፖሊሲ አዘምን",
+    "fileClaim": "ይገባኛል ጥያቄ አስገባ",
+    "makePayment": "ክፍያ አድርግ",
+    "viewClaims": "ይገባኛል ጥያቄዎች ተመልከት",
+    "contactAgent": "ወኪልን አነጋግር",
+    "requestQuote": "ዋጋ ጠይቅ",
+    "addVehicle": "ተሽከርካሪ ጨምር",
+    "removeVehicle": "ተሽከርካሪ አስወግድ"
+  },
+  "forms": {
+    "createPolicy": "አዲስ ፖሊሲ ፍጠር",
+    "editPolicy": "ፖሊሲ አርም",
+    "renewPolicy": "ፖሊሲ አድስ",
+    "vehicleInfo": "የተሽከርካሪ መረጃ",
+    "personalInfo": "የግል መረጃ",
+    "coverageOptions": "የሽፋን አማራጮች",
+    "paymentInfo": "የክፍያ መረጃ",
+    "reviewSubmit": "ግምግም እና አስገባ"
+  },
+  "messages": {
+    "policyCreated": "ፖሊሲ በተሳካ ሁኔታ ተፈጠረ",
+    "policyUpdated": "ፖሊሲ በተሳካ ሁኔታ ተዘምኗል",
+    "policyRenewed": "ፖሊሲ በተሳካ ሁኔታ ታደሰ",
+    "policyCancelled": "ፖሊሲ በተሳካ ሁኔታ ተሰረዘ",
+    "paymentProcessed": "ክፍያ በተሳካ ሁኔታ ተሰራ",
+    "expiringWarning": "የእርስዎ ፖሊሲ በቅርቡ ያልቃል",
+    "renewalReminder": "ፖሊሲዎን የማደስ ጊዜ ደርሷል",
+    "paymentDue": "ክፍያ መክፈል ያለበት ጊዜ ደርሷል",
+    "paymentOverdue": "ክፍያ ዘግይቷል"
+  }
+}

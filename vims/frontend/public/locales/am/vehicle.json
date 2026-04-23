@@ -1,0 +1,99 @@
+{
+  "vehicle": {
+    "title": "ተሽከርካሪ",
+    "vehicles": "ተሽከርካሪዎች",
+    "myVehicles": "የእኔ ተሽከርካሪዎች",
+    "vehicleInfo": "የተሽከርካሪ መረጃ",
+    "vehicleDetails": "የተሽከርካሪ ዝርዝሮች",
+    "registration": "ምዝገባ",
+    "make": "አምራች",
+    "model": "ሞዴል",
+    "year": "አመት",
+    "color": "ቀለም",
+    "vin": "የቪአይኤን ቁጥር",
+    "plateNumber": "የታርጋ ቁጥር",
+    "engineNumber": "የሞተር ቁጥር",
+    "chassisNumber": "የቻሲስ ቁጥር",
+    "fuelType": "የነዳጅ አይነት",
+    "transmission": "ማስተላለፊያ",
+    "mileage": "የተጓዘ ርቀት",
+    "condition": "ሁኔታ",
+    "value": "የተሽከርካሪ ዋጋ",
+    "owner": "ባለቤት",
+    "registrationDate": "የምዝገባ ቀን",
+    "expiryDate": "የምዝገባ ማለቂያ",
+    "insuranceStatus": "የኢንሹራንስ ሁኔታ",
+    "lastInspection": "የመጨረሻ ምርመራ",
+    "nextInspection": "ቀጣይ ምርመራ"
+  },
+  "fuelTypes": {
+    "gasoline": "ቤንዚን",
+    "diesel": "ናፍጣ",
+    "electric": "ኤሌክትሪክ",
+    "hybrid": "ድብልቅ",
+    "lpg": "ኤልፒጂ",
+    "cng": "ሲኤንጂ"
+  },
+  "transmissions": {
+    "manual": "በእጅ",
+    "automatic": "ራስ-ሰር",
+    "cvt": "ሲቪቲ",
+    "semi_automatic": "ከፊል ራስ-ሰር"
+  },
+  "conditions": {
+    "excellent": "በጣም ጥሩ",
+    "good": "ጥሩ",
+    "fair": "መካከለኛ",
+    "poor": "መጥፎ",
+    "damaged": "የተበላሸ"
+  },
+  "status": {
+    "registered": "የተመዘገበ",
+    "unregistered": "ያልተመዘገበ",
+    "suspended": "የታገደ",
+    "expired": "የጊዜው ያለፈ",
+    "active": "ንቁ",
+    "inactive": "ንቁ ያልሆነ"
+  },
+  "actions": {
+    "addVehicle": "ተሽከርካሪ ጨምር",
+    "editVehicle": "ተሽከርካሪ አርም",
+    "removeVehicle": "ተሽከርካሪ አስወግድ",
+    "viewVehicle": "ተሽከርካሪ ተመልከት",
+    "insureVehicle": "ተሽከርካሪ አሽከርክር",
+    "renewRegistration": "ምዝገባ አድስ",
+    "scheduleInspection": "ምርመራ ይያዙ",
+    "viewHistory": "ታሪክ ተመልከት",
+    "uploadDocuments": "ሰነዶች አስገባ",
+    "transferOwnership": "ባለቤትነት አስተላልፍ"
+  },
+  "forms": {
+    "vehicleRegistration": "የተሽከርካሪ ምዝገባ",
+    "basicInfo": "መሰረታዊ መረጃ",
+    "technicalSpecs": "ቴክኒካል ዝርዝሮች",
+    "ownershipInfo": "የባለቤትነት መረጃ",
+    "insuranceInfo": "የኢንሹራንስ መረጃ",
+    "documentsUpload": "ሰነዶች መስቀል"
+  },
+  "documents": {
+    "registrationCertificate": "የምዝገባ ሰርተፊኬት",
+    "insuranceCertificate": "የኢንሹራንስ ሰርተፊኬት",
+    "drivingLicense": "የመንዳት ፍቃድ",
+    "inspectionCertificate": "የምርመራ ሰርተፊኬት",
+    "ownershipDocument": "የባለቤትነት ሰነድ",
+    "importPermit": "የማስመጣት ፍቃድ",
+    "customsClearance": "የጉምሩክ ማጽዳቂያ"
+  },
+  "messages": {
+    "vehicleAdded": "ተሽከርካሪ በተሳካ ሁኔታ ተጨመረ",
+    "vehicleUpdated": "ተሽከርካሪ በተሳካ ሁኔታ ተዘምኗል",
+    "vehicleRemoved": "ተሽከርካሪ በተሳካ ሁኔታ ተወግዷል",
+    "registrationRenewed": "ምዝገባ በተሳካ ሁኔታ ታደሰ",
+    "inspectionScheduled": "ምርመራ በተሳካ ሁኔታ ተያዘ",
+    "documentsUploaded": "ሰነዶች በተሳካ ሁኔታ ተሰቀሉ",
+    "ownershipTransferred": "ባለቤትነት በተሳካ ሁኔታ ተላለፈ",
+    "registrationExpiring": "የተሽከርካሪ ምዝገባ በቅርቡ ያልቃል",
+    "inspectionDue": "የተሽከርካሪ ምርመራ ጊዜው ደርሷል",
+    "insuranceExpiring": "የተሽከርካሪ ኢንሹራንስ በቅርቡ ያልቃል"
+  }
+}

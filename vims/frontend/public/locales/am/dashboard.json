@@ -1,0 +1,133 @@
+{
+  "customer": {
+    "title": "የደንበኛ ዳሽቦርድ",
+    "welcome": "እንኳን ደህና ተመለሱ",
+    "subtitle": "የተሽከርካሪ ኢንሹራንስ አገልግሎቶችዎን በብቃት ያስተዳድሩ",
+    "overview": "አጠቃላይ እይታ",
+    "myPolicies": "የእኔ የኢንሹራንስ ፖሊሲዎች",
+    "recentActivities": "የቅርብ ጊዜ እንቅስቃሴዎች",
+    "quickActions": "ፈጣን እርምጃዎች",
+    "stats": {
+      "activePolicies": "ንቁ ፖሊሲዎች",
+      "pendingClaims": "በመጠባበቅ ላይ ያሉ ይገባኛል ጥያቄዎች",
+      "duePayments": "መክፈል ያለባቸው ክፍያዎች",
+      "myVehicles": "የእኔ ተሽከርካሪዎች",
+      "totalCoverage": "ጠቅላላ ሽፋን",
+      "policyPortfolio": "የፖሊሲ ፖርትፎሊዮ"
+    },
+    "actions": {
+      "fileAccidentReport": "የአደጋ ሪፖርት አስገባ",
+      "policyAnalytics": "የፖሊሲ ትንተና",
+      "manageDocuments": "ሰነዶችን አስተዳድር",
+      "scheduleInspection": "ምርመራ ይያዙ",
+      "claimAssistance": "የይገባኛል ጥያቄ እርዳታ",
+      "emergencySupport": "የአደጋ ጊዜ ድጋፍ",
+      "policyUpgrade": "የፖሊሲ ማሻሻያ",
+      "travelInsurance": "የጉዞ ኢንሹራንስ",
+      "viewPolicies": "ሁሉንም ፖሊሲዎች ተመልከት",
+      "viewClaims": "ሁሉንም ይገባኛል ጥያቄዎች ተመልከት",
+      "makePayment": "ክፍያ አድርግ",
+      "contactSupport": "ድጋፍን አነጋግር"
+    },
+    "tabs": {
+      "overview": "አጠቃላይ እይታ",
+      "policies": "የእኔ ፖሊሲዎች",
+      "claims": "ይገባኛል ጥያቄዎች እና ሪፖርቶች",
+      "documents": "ሰነዶች",
+      "analytics": "ትንተና"
+    },
+    "noData": {
+      "policies": "ምንም ንቁ ፖሊሲዎች አልተገኙም",
+      "claims": "ምንም ይገባኛል ጥያቄዎች አልተገቡም",
+      "activities": "ምንም የቅርብ ጊዜ እንቅስቃሴ የለም",
+      "documents": "ምንም ሰነዶች ገና አልተሰቀሉም"
+    }
+  },
+  "staff": {
+    "title": "የሰራተኞች ስራዎች ዳሽቦርድ",
+    "welcome": "እንኳን ደህና ተመለሱ",
+    "subtitle": "ኮንትራቶችን፣ ይገባኛል ጥያቄዎችን እና የደንበኞች አገልግሎቶችን ያስተዳድሩ",
+    "myTasks": "የእኔ ተግባራት",
+    "contracts": "ኮንትራቶች",
+    "claimsReview": "የይገባኛል ጥያቄዎች ግምገማ",
+    "customerManagement": "የደንበኞች አስተዳደር",
+    "performance": "አፈጻጸም",
+    "stats": {
+      "myContracts": "የእኔ ኮንትራቶች",
+      "activeContracts": "ንቁ ኮንትራቶች",
+      "pendingClaims": "በመጠባበቅ ላይ ያሉ ይገባኛል ጥያቄዎች",
+      "completedTasks": "የተጠናቀቁ ተግባራት",
+      "customerRating": "የደንበኞች ደረጃ",
+      "efficiencyScore": "የብቃት ነጥብ",
+      "workload": "የስራ ጫና"
+    },
+    "actions": {
+      "processClaims": "ይገባኛል ጥያቄዎችን ሂደት",
+      "customerSupport": "የደንበኞች ድጋፍ",
+      "policyManagement": "የፖሊሲ አስተዳደር",
+      "generateReports": "ሪፖርቶች ፍጠር",
+      "createContract": "አዲስ ኮንትራት ፍጠር",
+      "reviewClaims": "ይገባኛል ጥያቄዎችን ግምግም",
+      "manageCustomers": "ደንበኞችን አስተዳድር"
+    },
+    "tasks": {
+      "todaysPriority": "የዛሬ ቅድሚያ ተግባራት",
+      "allCompleted": "ሁሉም ተግባራት ተጠናቀዋል! ጥሩ ስራ!",
+      "overdue": "የዘገየ",
+      "priority": {
+        "high": "ከፍተኛ ቅድሚያ",
+        "medium": "መካከለኛ ቅድሚያ",
+        "low": "ዝቅተኛ ቅድሚያ"
+      }
+    }
+  },
+  "admin": {
+    "title": "የላቀ አስተዳዳሪ ዳሽቦርድ",
+    "welcome": "የላቀ አስተዳዳሪ ዳሽቦርድ",
+    "subtitle": "ሙሉ የስርዓት ቁጥጥር እና አስተዳደር",
+    "systemHealth": "የስርዓት ጤንነት",
+    "userAnalytics": "የተጠቃሚዎች ትንተና",
+    "policyManagement": "የፖሊሲ አስተዳደር",
+    "claimsProcessing": "የይገባኛል ጥያቄዎች ሂደት",
+    "businessAnalytics": "የንግድ ትንተና",
+    "systemMonitor": "የስርዓት ክትትል",
+    "stats": {
+      "totalUsers": "ጠቅላላ ተጠቃሚዎች",
+      "activePolicies": "ንቁ ፖሊሲዎች",
+      "pendingClaims": "በመጠባበቅ ላይ ያሉ ይገባኛል ጥያቄዎች",
+      "totalRevenue": "ጠቅላላ ገቢ",
+      "recentAccidents": "የቅርብ ጊዜ አደጋዎች",
+      "systemHealth": "የስርዓት ጤንነት"
+    },
+    "actions": {
+      "userManagement": "የተጠቃሚዎች አስተዳደር",
+      "accidentReports": "የአደጋ ሪፖርቶች",
+      "documentCenter": "የሰነድ ማዕከል",
+      "systemSettings": "የስርዓት ቅንብሮች",
+      "manageUsers": "ተጠቃሚዎችን አስተዳድር",
+      "viewComplaints": "ቅሬታዎችን ተመልከት",
+      "approveContracts": "ኮንትራቶችን ፈቅድ"
+    },
+    "userDistribution": {
+      "title": "የተጠቃሚዎች ስርጭት",
+      "customers": "ደንበኞች",
+      "staff": "ሰራተኞች",
+      "admins": "አስተዳዳሪዎች"
+    },
+    "userStatus": {
+      "title": "የተጠቃሚዎች ሁኔታ",
+      "activeUsers": "ንቁ ተጠቃሚዎች",
+      "pendingApproval": "ፈቃድ በመጠባበቅ ላይ"
+    },
+    "recentRegistrations": "የቅርብ ጊዜ ምዝገባዎች",
+    "systemStatus": {
+      "title": "የስርዓት ሁኔታ",
+      "database": "ዳታቤዝ",
+      "apiServices": "ኤፒአይ አገልግሎቶች",
+      "backupSystem": "የመጠባበቂያ ስርዓት",
+      "allOperational": "ሁሉም ስርዓቶች እየሰሩ ናቸው",
+      "responseTime": "የምላሽ ጊዜ",
+      "nextBackup": "ቀጣዩ መጠባበቂያ በ"
+    }
+  }
+}

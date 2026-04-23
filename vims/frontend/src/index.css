@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import custom animations */
+@import './styles/animations.css';
+/* Add this to your global CSS */
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#root {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* Prevent layout "vibration" when scrollbars appear/disappear by reserving gutter */
+html {
+  
+/* Debug utility: disable all animations/transitions to help isolate layout vibration */
+.no-animations, .no-animations * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+  /* modern browsers: reserve gutter so scrollbar presence doesn't shift layout */
+  scrollbar-gutter: stable both-edges;
+}
+
+/* Ensure vertical scrollbar space is always reserved to avoid width shift */
+body {
+  overflow-y: scroll;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Make scrollbar width consistent to avoid jumps when it appears */
+/* Firefox */
+html, body {
+  scrollbar-width: thin;
+}
+
+/* Webkit (Chrome, Edge) — set an explicit scrollbar width so layout reserves space */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.18);
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Remove any container constraints */
+.container {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+/* Footer animation keyframes used by footer component */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}/* Disable ALL transform animations for Customer Dashboard */
+.no-animate * {
+  transition: none !important;
+  transform: none !important;
+}
+* {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}

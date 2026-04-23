@@ -1,0 +1,99 @@
+{
+  "vehicle": {
+    "title": "Vehicle",
+    "vehicles": "Vehicles",
+    "myVehicles": "My Vehicles",
+    "vehicleInfo": "Vehicle Information",
+    "vehicleDetails": "Vehicle Details",
+    "registration": "Registration",
+    "make": "Make",
+    "model": "Model",
+    "year": "Year",
+    "color": "Color",
+    "vin": "VIN Number",
+    "plateNumber": "Plate Number",
+    "engineNumber": "Engine Number",
+    "chassisNumber": "Chassis Number",
+    "fuelType": "Fuel Type",
+    "transmission": "Transmission",
+    "mileage": "Mileage",
+    "condition": "Condition",
+    "value": "Vehicle Value",
+    "owner": "Owner",
+    "registrationDate": "Registration Date",
+    "expiryDate": "Registration Expiry",
+    "insuranceStatus": "Insurance Status",
+    "lastInspection": "Last Inspection",
+    "nextInspection": "Next Inspection"
+  },
+  "fuelTypes": {
+    "gasoline": "Gasoline",
+    "diesel": "Diesel",
+    "electric": "Electric",
+    "hybrid": "Hybrid",
+    "lpg": "LPG",
+    "cng": "CNG"
+  },
+  "transmissions": {
+    "manual": "Manual",
+    "automatic": "Automatic",
+    "cvt": "CVT",
+    "semi_automatic": "Semi-Automatic"
+  },
+  "conditions": {
+    "excellent": "Excellent",
+    "good": "Good",
+    "fair": "Fair",
+    "poor": "Poor",
+    "damaged": "Damaged"
+  },
+  "status": {
+    "registered": "Registered",
+    "unregistered": "Unregistered",
+    "suspended": "Suspended",
+    "expired": "Expired",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "actions": {
+    "addVehicle": "Add Vehicle",
+    "editVehicle": "Edit Vehicle",
+    "removeVehicle": "Remove Vehicle",
+    "viewVehicle": "View Vehicle",
+    "insureVehicle": "Insure Vehicle",
+    "renewRegistration": "Renew Registration",
+    "scheduleInspection": "Schedule Inspection",
+    "viewHistory": "View History",
+    "uploadDocuments": "Upload Documents",
+    "transferOwnership": "Transfer Ownership"
+  },
+  "forms": {
+    "vehicleRegistration": "Vehicle Registration",
+    "basicInfo": "Basic Information",
+    "technicalSpecs": "Technical Specifications",
+    "ownershipInfo": "Ownership Information",
+    "insuranceInfo": "Insurance Information",
+    "documentsUpload": "Documents Upload"
+  },
+  "documents": {
+    "registrationCertificate": "Registration Certificate",
+    "insuranceCertificate": "Insurance Certificate",
+    "drivingLicense": "Driving License",
+    "inspectionCertificate": "Inspection Certificate",
+    "ownershipDocument": "Ownership Document",
+    "importPermit": "Import Permit",
+    "customsClearance": "Customs Clearance"
+  },
+  "messages": {
+    "vehicleAdded": "Vehicle added successfully",
+    "vehicleUpdated": "Vehicle updated successfully",
+    "vehicleRemoved": "Vehicle removed successfully",
+    "registrationRenewed": "Registration renewed successfully",
+    "inspectionScheduled": "Inspection scheduled successfully",
+    "documentsUploaded": "Documents uploaded successfully",
+    "ownershipTransferred": "Ownership transferred successfully",
+    "registrationExpiring": "Vehicle registration is expiring soon",
+    "inspectionDue": "Vehicle inspection is due",
+    "insuranceExpiring": "Vehicle insurance is expiring soon"
+  }
+}

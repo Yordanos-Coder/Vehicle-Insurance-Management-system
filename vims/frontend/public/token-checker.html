@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Token Status Checker - VIMS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        
+        .status-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #ddd;
+        }
+        
+        .status-card.success {
+            border-left-color: #10b981;
+            background: #ecfdf5;
+        }
+        
+        .status-card.error {
+            border-left-color: #ef4444;
+            background: #fef2f2;
+        }
+        
+        .status-card.warning {
+            border-left-color: #f59e0b;
+            background: #fffbeb;
+        }
+        
+        .status-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .status-content {
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: #555;
+            white-space: pre-wrap;
+            word-break: break-all;
+        }
+        
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            transition: all 0.2s;
+        }
+        
+        button:hover {
+            background: #5568d3;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        
+        button.danger {
+            background: #ef4444;
+        }
+        
+        button.danger:hover {
+            background: #dc2626;
+        }
+        
+        .actions {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #e5e7eb;
+        }
+        
+        .icon {
+            display: inline-block;
+            margin-right: 8px;
+        }
+        
+        .recommendation {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .recommendation-title {
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 8px;
+        }
+        
+        .recommendation-text {
+            color: #1e3a8a;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Token Status Checker</h1>
+        <p class="subtitle">Diagnose authentication issues for VIMS payment system</p>
+        
+        <div id="results"></div>
+        
+        <div class="actions">
+            <button onclick="checkStatus()">
+                <span class="icon">🔄</span> Refresh Check
+            </button>
+            <button onclick="copyResults()">
+                <span class="icon">📋</span> Copy Results
+            </button>
+            <button onclick="clearStorage()" class="danger">
+                <span class="icon">🗑️</span> Clear Storage & Logout
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function checkStatus() {
+            const results = document.getElementById('results');
+            results.innerHTML = '';
+            
+            let overallStatus = 'success';
+            let recommendation = '';
+            
+            // Check 1: Token in localStorage
+            const token = localStorage.getItem('token');
+            const authToken = localStorage.getItem('authToken');
+            
+            if (token || authToken) {
+                const actualToken = token || authToken;
+                results.innerHTML += `
+                    <div class="status-card success">
+                        <div class="status-title">✅ Token Found</div>
+                        <div class="status-content">Location: ${token ? 'localStorage.token' : 'localStorage.authToken'}
+Length: ${actualToken.length} characters
+Preview: ${actualToken.substring(0, 50)}...
+Format: ${actualToken.startsWith('eyJ') ? 'Valid JWT format' : 'Invalid format'}</div>
+                    </div>
+                `;
+            } else {
+                overallStatus = 'error';
+                results.innerHTML += `
+                    <div class="status-card error">
+                        <div class="status-title">❌ No Token Found</div>
+                        <div class="status-content">No token found in localStorage.token or localStorage.authToken
+This means you are not logged in or the token was not saved properly.</div>
+                    </div>
+                `;
+            }
+            
+            // Check 2: UserInfo
+            const userInfoStr = localStorage.getItem('userInfo');
+            if (userInfoStr) {
+                try {
+                    const userInfo = JSON.parse(userInfoStr);
+                    const isAdmin = userInfo.role === 'admin';
+                    
+                    results.innerHTML += `
+                        <div class="status-card ${isAdmin ? 'success' : 'warning'}">
+                            <div class="status-title">${isAdmin ? '✅' : '⚠️'} User Information</div>
+                            <div class="status-content">Email: ${userInfo.email || 'Not set'}
+Role: ${userInfo.role || 'Not set'}
+Full Name: ${userInfo.fullName || 'Not set'}
+Token in userInfo: ${userInfo.token ? 'Yes' : 'No'}
+Admin Access: ${isAdmin ? 'YES ✅' : 'NO ❌'}</div>
+                        </div>
+                    `;
+                    
+                    if (!isAdmin) {
+                        overallStatus = 'warning';
+                        recommendation = 'You need to log in with an admin account to process payments.';
+                    }
+                } catch (e) {
+                    overallStatus = 'error';
+                    results.innerHTML += `
+                        <div class="status-card error">
+                            <div class="status-title">❌ Invalid UserInfo</div>
+                            <div class="status-content">Failed to parse userInfo from localStorage
+Error: ${e.message}</div>
+                        </div>
+                    `;
+                }
+            } else {
+                overallStatus = 'error';
+                results.innerHTML += `
+                    <div class="status-card error">
+                        <div class="status-title">❌ No User Information</div>
+                        <div class="status-content">localStorage.userInfo is not set
+This means you are not logged in.</div>
+                    </div>
+                `;
+            }
+            
+            // Check 3: All localStorage keys
+            const allKeys = Object.keys(localStorage);
+            results.innerHTML += `
+                <div class="status-card">
+                    <div class="status-title">📦 All LocalStorage Keys</div>
+                    <div class="status-content">${allKeys.length > 0 ? allKeys.join('\n') : 'No keys found'}</div>
+                </div>
+            `;
+            
+            // Check 4: Token expiry (if JWT)
+            if (token && token.startsWith('eyJ')) {
+                try {
+                    const payload = JSON.parse(atob(token.split('.')[1]));
+                    const exp = payload.exp;
+                    const now = Math.floor(Date.now() / 1000);
+                    const isExpired = exp < now;
+                    const timeLeft = exp - now;
+                    
+                    results.innerHTML += `
+                        <div class="status-card ${isExpired ? 'error' : 'success'}">
+                            <div class="status-title">${isExpired ? '❌' : '✅'} Token Expiry</div>
+                            <div class="status-content">Issued: ${new Date(payload.iat * 1000).toLocaleString()}
+Expires: ${new Date(exp * 1000).toLocaleString()}
+Status: ${isExpired ? 'EXPIRED ❌' : 'Valid ✅'}
+${!isExpired ? `Time remaining: ${Math.floor(timeLeft / 86400)} days, ${Math.floor((timeLeft % 86400) / 3600)} hours` : 'Token has expired!'}</div>
+                        </div>
+                    `;
+                    
+                    if (isExpired) {
+                        overallStatus = 'error';
+                        recommendation = 'Your token has expired. Log out and log back in to get a new token.';
+                    }
+                } catch (e) {
+                    results.innerHTML += `
+                        <div class="status-card warning">
+                            <div class="status-title">⚠️ Cannot Parse Token</div>
+                            <div class="status-content">Failed to decode JWT token
+Error: ${e.message}</div>
+                        </div>
+                    `;
+                }
+            }
+            
+            // Recommendation
+            if (!recommendation) {
+                if (overallStatus === 'success') {
+                    recommendation = 'Everything looks good! If you\'re still getting 401 errors, try logging out and back in to refresh your token.';
+                } else if (overallStatus === 'error') {
+                    recommendation = 'You need to log in to the application. Go to the login page and sign in with your admin credentials.';
+                }
+            }
+            
+            results.innerHTML += `
+                <div class="recommendation">
+                    <div class="recommendation-title">💡 Recommendation</div>
+                    <div class="recommendation-text">${recommendation}</div>
+                </div>
+            `;
+        }
+        
+        function copyResults() {
+            const results = document.getElementById('results').innerText;
+            navigator.clipboard.writeText(results).then(() => {
+                alert('✅ Results copied to clipboard!');
+            }).catch(() => {
+                alert('❌ Failed to copy. Please copy manually.');
+            });
+        }
+        
+        function clearStorage() {
+            if (confirm('⚠️ This will log you out and clear all stored data. Continue?')) {
+                localStorage.clear();
+                sessionStorage.clear();
+                alert('✅ Storage cleared! Please log in again.');
+                checkStatus();
+            }
+        }
+        
+        // Run check on page load
+        checkStatus();
+    </script>
+</body>
+</html>

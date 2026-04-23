@@ -1,0 +1,133 @@
+{
+  "customer": {
+    "title": "Customer Dashboard",
+    "welcome": "Welcome back",
+    "subtitle": "Manage your vehicle insurance services efficiently",
+    "overview": "Overview",
+    "myPolicies": "My Insurance Policies",
+    "recentActivities": "Recent Activities",
+    "quickActions": "Quick Actions",
+    "stats": {
+      "activePolicies": "My Insured Vehicle",
+      "pendingClaims": "Pending Claims",
+      "duePayments": "Due Payments",
+      "myVehicles": "My Vehicles",
+      "totalCoverage": "Total Coverage",
+      "policyPortfolio": "Policy Portfolio"
+    },
+    "actions": {
+      "fileAccidentReport": "File Accident Report",
+      "policyAnalytics": "Policy Analytics",
+      "manageDocuments": "Manage Documents",
+      "scheduleInspection": "Schedule Inspection",
+      "claimAssistance": "Claim Assistance",
+      "emergencySupport": "Emergency Support",
+      "policyUpgrade": "Policy Upgrade",
+      "travelInsurance": "Travel Insurance",
+      "viewPolicies": "View All Policies",
+      "viewClaims": "View All Claims",
+      "makePayment": "Make Payment",
+      "contactSupport": "Contact Support"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "policies": "My Policies",
+      "claims": "Claims & Reports",
+      "documents": "Documents",
+      "analytics": "Analytics"
+    },
+    "noData": {
+      "policies": "No active policies found",
+      "claims": "No claims filed",
+      "activities": "No recent activity",
+      "documents": "No documents uploaded yet"
+    }
+  },
+  "staff": {
+    "title": "Staff Operations Dashboard",
+    "welcome": "Welcome back",
+    "subtitle": "Manage contracts, claims, and customer services",
+    "myTasks": "My Tasks",
+    "contracts": "Contracts",
+    "claimsReview": "Claims Review",
+    "customerManagement": "Customer Management",
+    "performance": "Performance",
+    "stats": {
+      "myContracts": "My Contracts",
+      "activeContracts": "Active Contracts",
+      "pendingClaims": "Pendingm Claims",
+      "completedTasks": "Completed Tasks",
+      "customerRating": "Customer Rating",
+      "efficiencyScore": "Efficiency Score",
+      "workload": "Workload"
+    },
+    "actions": {
+      "processClaims": "Process Claims",
+      "customerSupport": "Customer Support",
+      "policyManagement": "Policy Management",
+      "generateReports": "Generate Reports",
+      "createContract": "Create New Contract",
+      "reviewClaims": "Review Claims",
+      "manageCustomers": "Manage Customers"
+    },
+    "tasks": {
+      "todaysPriority": "Today's Priority Tasks",
+      "allCompleted": "All tasks completed! Great work!",
+      "overdue": "Overdue",
+      "priority": {
+        "high": "High Priority",
+        "medium": "Medium Priority",
+        "low": "Low Priority"
+      }
+    }
+  },
+  "admin": {
+    "title": "Advanced Admin Dashboard",
+    "welcome": "Advanced Admin Dashboard",
+    "subtitle": "Complete system oversight and management",
+    "systemHealth": "System Health",
+    "userAnalytics": "User Analytics",
+    "policyManagement": "Policy Management",
+    "claimsProcessing": "Claims Processing",
+    "businessAnalytics": "Business Analytics",
+    "systemMonitor": "System Monitor",
+    "stats": {
+      "totalUsers": "Total Users",
+      "activePolicies": "Active Policies",
+      "pendingClaims": "Pending Claims",
+      "totalRevenue": "Total Revenue",
+      "recentAccidents": "Recent Accidents",
+      "systemHealth": "System Health"
+    },
+    "actions": {
+      "userManagement": "User Management",
+      "accidentReports": "Accident Management",
+      "documentCenter": "Document Center",
+      "systemSettings": "System Settings",
+      "manageUsers": "Manage Users",
+      "viewComplaints": "View Complaints",
+      "approveContracts": "Approve Contracts"
+    },
+    "userDistribution": {
+      "title": "User Distribution",
+      "customers": "Customers",
+      "staff": "Staff",
+      "admins": "Admins"
+    },
+    "userStatus": {
+      "title": "User Status",
+      "activeUsers": "Active Users",
+      "pendingApproval": "Pending Approval"
+    },
+    "recentRegistrations": "Recent Registrations",
+    "systemStatus": {
+      "title": "System Status",
+      "database": "Database",
+      "apiServices": "API Services",
+      "backupSystem": "Backup System",
+      "allOperational": "All systems operational",
+      "responseTime": "Response time",
+      "nextBackup": "Next backup in"
+    }
+  }
+}

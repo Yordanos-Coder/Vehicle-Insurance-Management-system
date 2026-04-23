@@ -1,0 +1,29 @@
+🚗 ADD REAL CAR DRIVING VIDEOS HERE
+
+To add car/vehicle insurance videos to the homepage:
+
+1. Download car driving videos from:
+   - Pexels.com/videos (search: "highway driving cars")
+   - Pixabay.com/videos (search: "city traffic cars")
+
+2. Rename your videos to:
+   ✅ highway-cars-driving.mp4 (cars on highway)
+   ✅ city-traffic-professional.mp4 (urban driving)
+   ✅ vehicle-insurance-hero.mp4 (insurance theme)
+   ✅ cars-highway-aerial.mp4 (aerial highway view)
+
+3. Place the MP4 files in this /videos/ folder
+
+4. Refresh the homepage to see real car driving videos!
+
+📋 Video Requirements:
+- Format: MP4 (H.264)
+- Resolution: 1920x1080 (Full HD)
+- Duration: 15-30 seconds
+- Content: Real cars driving on highways and city roads
+- File size: Under 15MB each
+
+🎯 The homepage will automatically use the first available car video
+and loop it continuously as the background.
+
+Perfect for vehicle insurance! 🚗✨

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <defs>
+    <style>
+      .ring { fill:none; stroke:#1e3a8a; stroke-width:4 }
+      .inner { fill:#1e40af }
+      .text { fill:#1e3a8a; font-family: Arial, sans-serif; font-weight:700; font-size:12px }
+    </style>
+  </defs>
+  <circle class="ring" cx="70" cy="70" r="64" />
+  <circle cx="70" cy="70" r="38" class="inner" />
+  <text x="70" y="74" text-anchor="middle" class="text">VIMS</text>
+</svg>

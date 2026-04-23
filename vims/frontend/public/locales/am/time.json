@@ -1,0 +1,29 @@
+{
+  "time": {
+    "justNow": "አሁን ብቻ",
+    "minuteAgo": "ከ{{count}} ደቂቃ በፊት",
+    "minuteAgo_plural": "ከ{{count}} ደቂቃዎች በፊት",
+    "hourAgo": "ከ{{count}} ሰዓት በፊት",
+    "hourAgo_plural": "ከ{{count}} ሰዓቶች በፊት",
+    "dayAgo": "ከ{{count}} ቀን በፊት",
+    "dayAgo_plural": "ከ{{count}} ቀናት በፊት",
+    "weekAgo": "ከ{{count}} ሳምንት በፊት",
+    "weekAgo_plural": "ከ{{count}} ሳምንታት በፊት",
+    "monthAgo": "ከ{{count}} ወር በፊት",
+    "monthAgo_plural": "ከ{{count}} ወራት በፊት",
+    "yearAgo": "ከ{{count}} አመት በፊት",
+    "yearAgo_plural": "ከ{{count}} አመታት በፊት",
+    "today": "ዛሬ",
+    "yesterday": "ትናንት",
+    "tomorrow": "ነገ",
+    "thisWeek": "በዚህ ሳምንት",
+    "lastWeek": "ባለፈው ሳምንት",
+    "nextWeek": "በሚቀጥለው ሳምንት",
+    "thisMonth": "በዚህ ወር",
+    "lastMonth": "ባለፈው ወር",
+    "nextMonth": "በሚቀጥለው ወር",
+    "thisYear": "በዚህ አመት",
+    "lastYear": "ባለፈው አመት",
+    "nextYear": "በሚቀጥለው አመት"
+  }
+}

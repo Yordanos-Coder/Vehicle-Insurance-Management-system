@@ -1,0 +1,29 @@
+{
+  "time": {
+    "justNow": "Just now",
+    "minuteAgo": "{{count}} minute ago",
+    "minuteAgo_plural": "{{count}} minutes ago",
+    "hourAgo": "{{count}} hour ago",
+    "hourAgo_plural": "{{count}} hours ago",
+    "dayAgo": "{{count}} day ago",
+    "dayAgo_plural": "{{count}} days ago",
+    "weekAgo": "{{count}} week ago",
+    "weekAgo_plural": "{{count}} weeks ago",
+    "monthAgo": "{{count}} month ago",
+    "monthAgo_plural": "{{count}} months ago",
+    "yearAgo": "{{count}} year ago",
+    "yearAgo_plural": "{{count}} years ago",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "tomorrow": "Tomorrow",
+    "thisWeek": "This week",
+    "lastWeek": "Last week",
+    "nextWeek": "Next week",
+    "thisMonth": "This month",
+    "lastMonth": "Last month",
+    "nextMonth": "Next month",
+    "thisYear": "This year",
+    "lastYear": "Last year",
+    "nextYear": "Next year"
+  }
+}

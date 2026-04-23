@@ -1,0 +1,1011 @@
+/* Initiate Payment Modal - Responsive Styles */
+
+/* Base Modal Styles */
+.payment-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.payment-modal {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  max-width: 56rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Header */
+.payment-modal-header {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(to right, #2563eb, #1d4ed8);
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.payment-modal-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.payment-modal-subtitle {
+  font-size: 0.875rem;
+  color: #bfdbfe;
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.payment-modal-close {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.payment-modal-close:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Form Content */
+.payment-modal-form {
+  padding: 1.5rem;
+}
+
+.payment-form-section {
+  margin-bottom: 1.5rem;
+}
+
+/* Accident Info Card */
+.accident-info-card {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.accident-info-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e40af;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.accident-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.accident-info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.accident-info-label {
+  color: #1e40af;
+  font-weight: 500;
+}
+
+.accident-info-value {
+  color: #1f2937;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input:disabled {
+  background-color: #f3f4f6;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* Input with Icon */
+.input-with-icon {
+  position: relative;
+}
+
+.input-icon-left {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.input-with-left-icon {
+  padding-left: 3.5rem;
+}
+
+.input-icon-right {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+}
+
+/* Grid Layouts */
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.form-col-span-2 {
+  grid-column: span 2;
+}
+
+/* Deductions Section */
+.deductions-section {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background: #f9fafb;
+}
+
+.deductions-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+/* Net Amount Display */
+.net-amount-card {
+  background: linear-gradient(to right, #ecfdf5, #d1fae5);
+  border: 2px solid #86efac;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.net-amount-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.net-amount-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.net-amount-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #15803d;
+}
+
+.net-amount-icon {
+  background: #bbf7d0;
+  padding: 1rem;
+  border-radius: 9999px;
+}
+
+.net-amount-breakdown {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #86efac;
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.breakdown-value {
+  font-weight: 500;
+}
+
+.breakdown-deduction {
+  color: #dc2626;
+}
+
+/* Recipient Details Section */
+.recipient-section {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.recipient-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+/* Claims Search */
+.claims-search {
+  position: relative;
+  margin-bottom: 0.75rem;
+}
+
+.claims-search-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.claims-search-input {
+  padding-left: 2.5rem;
+}
+
+.claims-list {
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  max-height: 10rem;
+  overflow-y: auto;
+}
+
+.claim-item {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.claim-item:last-child {
+  border-bottom: none;
+}
+
+.claim-item:hover {
+  background-color: #f9fafb;
+}
+
+.claim-item.selected {
+  background-color: #eff6ff;
+  border-left: 4px solid #3b82f6;
+}
+
+.claim-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.claim-number {
+  font-weight: 500;
+  color: #1f2937;
+  font-size: 0.875rem;
+}
+
+.claim-customer {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.claim-amount {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.claim-selected-badge {
+  color: #3b82f6;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Processing State */
+.processing-state {
+  text-align: center;
+  padding: 3rem 1.5rem;
+}
+
+.processing-spinner {
+  width: 4rem;
+  height: 4rem;
+  border: 4px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-radius: 9999px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.processing-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.processing-message {
+  color: #6b7280;
+}
+
+.processing-warning {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+.processing-status {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Modal Footer */
+.payment-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.btn {
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-cancel {
+  border: 2px solid #d1d5db;
+  background: white;
+  color: #374151;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #3b82f6, #2563eb);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(to right, #2563eb, #1d4ed8);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.btn-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Responsive Design */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .payment-modal {
+    max-width: 48rem;
+  }
+
+  .form-grid-2 {
+    gap: 1rem;
+  }
+
+  .form-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .accident-info-grid {
+    gap: 0.5rem;
+  }
+
+  .net-amount-value {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile (640px - 768px) */
+@media (max-width: 768px) {
+  .payment-modal-overlay {
+    padding: 0.5rem;
+  }
+
+  .payment-modal {
+    max-width: 100%;
+    max-height: 95vh;
+  }
+
+  .payment-modal-header {
+    padding: 1rem;
+  }
+
+  .payment-modal-title {
+    font-size: 1.125rem;
+  }
+
+  .payment-modal-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .payment-modal-form {
+    padding: 1rem;
+  }
+
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .form-grid-3 {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .form-col-span-2 {
+    grid-column: span 1;
+  }
+
+  .accident-info-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .net-amount-card {
+    padding: 1rem;
+  }
+
+  .net-amount-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .net-amount-value {
+    font-size: 1.5rem;
+  }
+
+  .net-amount-icon {
+    padding: 0.75rem;
+  }
+
+  .payment-modal-footer {
+    flex-direction: column-reverse;
+    padding: 1rem;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.875rem 1.5rem;
+  }
+
+  .deductions-section,
+  .recipient-section {
+    padding: 0.75rem;
+  }
+
+  .deductions-title,
+  .recipient-title {
+    font-size: 0.875rem;
+  }
+}
+
+/* Small Mobile (<640px) */
+@media (max-width: 640px) {
+  .payment-modal-overlay {
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  .payment-modal {
+    border-radius: 0;
+    max-height: 100vh;
+    height: 100vh;
+  }
+
+  .payment-modal-header {
+    padding: 0.75rem 1rem;
+    border-radius: 0;
+  }
+
+  .payment-modal-title {
+    font-size: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .payment-modal-subtitle {
+    font-size: 0.625rem;
+  }
+
+  .payment-modal-form {
+    padding: 0.75rem;
+  }
+
+  .form-group {
+    margin-bottom: 1rem;
+  }
+
+  .form-label {
+    font-size: 0.75rem;
+  }
+
+  .form-input,
+  .form-select,
+  .form-textarea {
+    padding: 0.625rem 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .accident-info-card {
+    padding: 0.75rem;
+  }
+
+  .accident-info-title {
+    font-size: 0.75rem;
+  }
+
+  .accident-info-grid {
+    font-size: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .net-amount-card {
+    padding: 0.75rem;
+  }
+
+  .net-amount-label {
+    font-size: 0.75rem;
+  }
+
+  .net-amount-value {
+    font-size: 1.25rem;
+  }
+
+  .breakdown-row {
+    font-size: 0.75rem;
+  }
+
+  .payment-modal-footer {
+    padding: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .btn {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+  }
+
+  .btn-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .processing-state {
+    padding: 2rem 1rem;
+  }
+
+  .processing-spinner {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .processing-title {
+    font-size: 1rem;
+  }
+
+  .processing-message {
+    font-size: 0.875rem;
+  }
+
+  .claims-list {
+    max-height: 8rem;
+  }
+
+  .claim-item {
+    padding: 0.5rem;
+  }
+
+  .claim-number {
+    font-size: 0.75rem;
+  }
+
+  .claim-customer,
+  .claim-amount {
+    font-size: 0.625rem;
+  }
+}
+
+/* Landscape Mobile */
+@media (max-width: 896px) and (orientation: landscape) {
+  .payment-modal {
+    max-height: 95vh;
+  }
+
+  .payment-modal-form {
+    max-height: calc(95vh - 8rem);
+    overflow-y: auto;
+  }
+
+  .form-grid-2,
+  .form-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .net-amount-content {
+    flex-direction: row;
+  }
+}
+
+/* Extra Small Screens (<375px) */
+@media (max-width: 375px) {
+  .payment-modal-title {
+    font-size: 0.875rem;
+  }
+
+  .payment-modal-subtitle {
+    display: none;
+  }
+
+  .form-input,
+  .form-select,
+  .form-textarea {
+    font-size: 0.8125rem;
+  }
+
+  .net-amount-value {
+    font-size: 1.125rem;
+  }
+
+  .btn {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.8125rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .payment-modal-overlay {
+    position: static;
+    background: white;
+  }
+
+  .payment-modal {
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .payment-modal-close,
+  .payment-modal-footer {
+    display: none;
+  }
+}
+
+
+/* Success State Styles */
+.success-state {
+  padding: 2rem;
+  text-align: center;
+}
+
+.success-icon-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  animation: successBounce 0.6s ease-out;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  color: #10b981;
+  filter: drop-shadow(0 4px 6px rgba(16, 185, 129, 0.3));
+}
+
+@keyframes successBounce {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.success-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.success-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.payment-details-card {
+  background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.payment-details-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.payment-details-title::before {
+  content: '📋';
+  font-size: 1.5rem;
+}
+
+.payment-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.detail-row.full-width {
+  grid-column: 1 / -1;
+}
+
+.detail-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.detail-value {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1f2937;
+  word-break: break-word;
+}
+
+.detail-value.amount {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #059669;
+}
+
+.detail-value.amount.highlight {
+  font-size: 1.25rem;
+  color: #10b981;
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  padding: 0.5rem;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.detail-value.code {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  background: #f3f4f6;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  color: #4b5563;
+}
+
+.detail-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.detail-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.detail-badge.processing {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.detail-badge.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.detail-badge.approved {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.detail-badge.failed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.payment-method-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.payment-method-badge::before {
+  content: '💳';
+}
+
+.payment-status-info {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background: #eff6ff;
+  border-left: 4px solid #3b82f6;
+  border-radius: 6px;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.payment-status-info p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #1e40af;
+  line-height: 1.5;
+}
+
+.success-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: white;
+  color: #3b82f6;
+  border: 2px solid #3b82f6;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #eff6ff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+}
+
+.btn-secondary .btn-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .payment-details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .success-actions {
+    flex-direction: column;
+  }
+  
+  .btn-secondary,
+  .success-actions .btn-primary {
+    width: 100%;
+  }
+}

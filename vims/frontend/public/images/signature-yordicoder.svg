@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+  <defs>
+    <style>
+      .sig { font-family: 'Brush Script MT', 'Pacifico', cursive; font-size:46px; fill:none; stroke:#111; stroke-width:1.6 }
+    </style>
+  </defs>
+  <text x="10" y="80" class="sig">yordicoder</text>
+</svg>

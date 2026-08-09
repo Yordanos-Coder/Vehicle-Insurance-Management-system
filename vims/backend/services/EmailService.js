@@ -135,7 +135,21 @@ class EmailService {
   }
   async sendNotificationEmail(emailData) {
     if (!this.transporter) {
-      throw new Error('Email service not initialized');
+      console.warn('⚠️ Email service not initialized. Logging email payload instead of sending.');
+      console.log('📧 Email payload:', {
+        to: emailData.to,
+        subject: emailData.subject,
+        message: emailData.message,
+        templateName: emailData.templateName || 'notification',
+        recipientName: emailData.recipientName || 'User',
+        actions: emailData.actions || []
+      });
+      return {
+        success: true,
+        message: 'Email payload logged because transport is not configured',
+        recipient: emailData.to,
+        fallback: true
+      };
     }
 
     try {

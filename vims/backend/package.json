@@ -5,9 +5,9 @@
   "description": "Vehicle Insurance Management System Backend",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
-    "production": "NODE_ENV=production node server.js",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "production": "NODE_ENV=production node index.js",
     "test:email": "node scripts/testEmail.js",
     "check:contracts": "node scripts/checkContracts.js",
     "test:staff-api": "node scripts/testStaffAPI.js",

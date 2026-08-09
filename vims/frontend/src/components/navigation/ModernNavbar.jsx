@@ -291,22 +291,22 @@ const ModernNavbar = ({ user, logout }) => {
   const ModernLogo = () => (
     <Link
       to="/"
-      className="flex items-center space-x-3 group"
+      className="flex items-center space-x-2 group"
       onClick={closeAllMenus}
     >
       <div className="relative">
-        <div className="w-12 h-12 bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-800 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-105 group-hover:rotate-3">
-          <span className="text-white font-bold text-lg">V</span>
+        <div className="w-10 h-10 bg-white rounded-xl flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-105">
+          <span className="text-blue-700 font-bold text-base">V</span>
         </div>
-        <div className="absolute -top-1 -right-1 w-4 h-4 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <HiSparkles className="w-3 h-3 text-white m-0.5" />
+        <div className="absolute -top-1 -right-1 w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <HiSparkles className="w-2 h-2 text-white m-0.5" />
         </div>
       </div>
       <div className="flex flex-col">
-        <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 via-blue-700 to-indigo-800 bg-clip-text text-transparent group-hover:from-blue-700 group-hover:via-indigo-700 group-hover:to-purple-800 transition-all duration-300">
+        <span className="text-xl font-bold text-white transition-all duration-300">
           VIMS
         </span>
-        <span className="text-xs text-gray-500 font-medium group-hover:text-gray-600 transition-colors">
+        <span className="text-[10px] text-white font-medium transition-colors">
           Insurance Management
         </span>
       </div>
@@ -320,10 +320,10 @@ const ModernNavbar = ({ user, logout }) => {
       <button
         data-menu-button
         onClick={toggleServicesDropdown}
-        className={`flex items-center space-x-2 px-4 py-2.5 rounded-xl font-medium transition-all duration-200 ${
+        className={`flex items-center space-x-2 px-3 py-2 rounded-lg font-medium transition-all duration-200 ${
           isServicesDropdownOpen 
-            ? 'bg-blue-50 text-blue-700 shadow-md' 
-            : 'text-gray-600 hover:text-gray-900 hover:bg-gray-50'
+            ? 'bg-white/20 text-white shadow-md' 
+            : 'text-white hover:text-white hover:bg-white/10'
         }`}
       >
         <span>Services</span>
@@ -419,20 +419,20 @@ const ModernNavbar = ({ user, logout }) => {
               relative flex items-center space-x-2 font-medium transition-all duration-200 group
               ${mobile 
                 ? "px-6 py-4 text-gray-700 hover:bg-blue-50 hover:text-blue-600 border-b border-gray-100 last:border-b-0" 
-                : "px-4 py-2.5 rounded-xl text-gray-600 hover:text-gray-900 hover:bg-gray-50"
+                : "px-3 py-2 rounded-lg text-white hover:text-white hover:bg-white/10"
               }
               ${isActive 
                 ? mobile 
                   ? "bg-blue-50 text-blue-600 border-r-4 border-blue-500" 
-                  : "text-blue-600 bg-blue-50 shadow-sm" 
+                  : "text-white bg-white/20 shadow-sm" 
                 : ""
               }
             `}
           >
-            <Icon className={`w-4 h-4 transition-colors ${isActive ? 'text-blue-500' : 'text-gray-400 group-hover:text-gray-600'}`} />
+            <Icon className={`w-4 h-4 transition-colors ${isActive ? 'text-white' : 'text-white group-hover:text-white'}`} />
             <span>{link.name}</span>
             {!mobile && isActive && (
-              <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-1 h-1 bg-blue-500 rounded-full"></div>
+              <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-1 h-1 bg-white rounded-full"></div>
             )}
           </Link>
         );
@@ -467,17 +467,17 @@ const ModernNavbar = ({ user, logout }) => {
     }
 
     return (
-      <div className="flex items-center space-x-3">
+      <div className="flex items-center space-x-2">
         <Link
           to="/login"
-          className="flex items-center space-x-2 px-4 py-2.5 text-blue-600 font-semibold hover:bg-blue-50 rounded-xl transition-all duration-200"
+          className="flex items-center space-x-2 px-3 py-2 text-white font-semibold hover:bg-white/10 rounded-lg transition-all duration-200"
         >
           <FaSignInAlt className="w-4 h-4" />
           <span>Sign In</span>
         </Link>
         <Link
           to="/register"
-          className="flex items-center space-x-2 px-6 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-200 transform hover:scale-105"
+          className="flex items-center space-x-2 px-4 py-2 bg-white text-blue-700 font-semibold rounded-lg shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-200 transform hover:scale-105"
         >
           <FaUserPlus className="w-4 h-4" />
           <span>Get Started</span>
@@ -619,13 +619,13 @@ const ModernNavbar = ({ user, logout }) => {
         <button
           data-menu-button
           onClick={toggleUserDropdown}
-          className={`flex items-center space-x-3 p-2 rounded-xl border-2 transition-all duration-200 ${
+          className={`flex items-center space-x-2 p-1.5 rounded-lg border-2 transition-all duration-200 ${
             isUserDropdownOpen 
-              ? 'border-blue-200 bg-blue-50 shadow-lg' 
-              : 'border-gray-200 bg-white hover:border-gray-300 hover:shadow-md'
+              ? 'border-white/50 bg-white/20 shadow-lg' 
+              : 'border-white/30 bg-white/10 hover:border-white/50 hover:shadow-md'
           }`}
         >
-          <div className="w-9 h-9 rounded-xl flex items-center justify-center overflow-hidden bg-gradient-to-br from-blue-600 to-indigo-700 shadow-md">
+          <div className="w-8 h-8 rounded-lg flex items-center justify-center overflow-hidden bg-gradient-to-br from-blue-600 to-indigo-700 shadow-md">
             {(() => {
               const url = getAvatarUrl();
               if (url) return <img src={url} alt="avatar" className="w-full h-full object-cover" />;
@@ -633,12 +633,12 @@ const ModernNavbar = ({ user, logout }) => {
             })()}
           </div>
           <div className="hidden lg:block text-left">
-            <p className="text-sm font-medium text-gray-900 truncate max-w-32">
+            <p className="text-sm font-medium text-white truncate max-w-32">
               {getUserDisplayName()}
             </p>
-            <p className="text-xs text-gray-500 capitalize">{user.role}</p>
+            <p className="text-xs text-white capitalize">{user.role}</p>
           </div>
-          <FaCaretDown className={`w-3 h-3 text-gray-400 transition-transform duration-200 ${isUserDropdownOpen ? "rotate-180" : ""}`} />
+          <FaCaretDown className={`w-3 h-3 text-white transition-transform duration-200 ${isUserDropdownOpen ? "rotate-180" : ""}`} />
         </button>
 
         {isUserDropdownOpen && <ModernUserDropdown />}
@@ -650,16 +650,16 @@ const ModernNavbar = ({ user, logout }) => {
     <button
       data-menu-button
       onClick={toggleMobileMenu}
-      className="p-2.5 rounded-xl hover:bg-gray-100 transition-all duration-200 md:hidden group"
+      className="p-2 rounded-lg hover:bg-white/10 transition-all duration-200 md:hidden group"
     >
       <div className="relative w-5 h-5">
-        <span className={`absolute block h-0.5 w-5 bg-gray-600 transform transition-all duration-300 ${
+        <span className={`absolute block h-0.5 w-5 bg-white transform transition-all duration-300 ${
           isMobileMenuOpen ? 'rotate-45 translate-y-2' : 'translate-y-0'
         }`}></span>
-        <span className={`absolute block h-0.5 w-5 bg-gray-600 transform transition-all duration-300 ${
+        <span className={`absolute block h-0.5 w-5 bg-white transform transition-all duration-300 ${
           isMobileMenuOpen ? 'opacity-0' : 'translate-y-2'
         }`}></span>
-        <span className={`absolute block h-0.5 w-5 bg-gray-600 transform transition-all duration-300 ${
+        <span className={`absolute block h-0.5 w-5 bg-white transform transition-all duration-300 ${
           isMobileMenuOpen ? '-rotate-45 translate-y-2' : 'translate-y-4'
         }`}></span>
       </div>
@@ -670,12 +670,12 @@ const ModernNavbar = ({ user, logout }) => {
     <nav 
       className={`fixed w-full top-0 z-50 transition-all duration-300 ${
         isScrolled 
-          ? 'bg-white/95 backdrop-blur-lg shadow-lg border-b border-gray-200/50' 
-          : 'bg-white/90 backdrop-blur-sm border-b border-gray-200/30'
+          ? 'bg-blue-600 shadow-lg border-b border-blue-700/50' 
+          : 'bg-blue-600 border-b border-blue-700/30'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-18">
+        <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <ModernLogo />
 

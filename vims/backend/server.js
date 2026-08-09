@@ -1,17 +1,39 @@
-import express from "express";
-import dotenv from "dotenv";
-import cors from "cors";
+import { fileURLToPath } from "url";
+import { dirname } from "path";
 import path from "path";
+import dotenv from "dotenv";
+import connectDB from "./config/db.js";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+const shouldLoadEnv = !process.env.CHAPA_SECRET_KEY && !process.env.MONGO_URI && !process.env.EMAIL_USER;
+if (shouldLoadEnv) {
+  const envPath = path.resolve(__dirname, '.env');
+  console.log('🔍 Loading .env from:', envPath);
+  const result = dotenv.config({ path: envPath });
+
+  if (result.error) {
+    console.error('❌ Error loading .env file:', result.error);
+  } else {
+    console.log('✅ .env file loaded successfully');
+    console.log('🔍 CHAPA_SECRET_KEY exists:', !!process.env.CHAPA_SECRET_KEY);
+    console.log('🔍 CHAPA_PUBLIC_KEY exists:', !!process.env.CHAPA_PUBLIC_KEY);
+    console.log('🔍 EMAIL_USER exists:', !!process.env.EMAIL_USER);
+    console.log('🔍 EMAIL_PASS exists:', !!process.env.EMAIL_PASS);
+    console.log('🔍 MONGO_URI exists:', !!process.env.MONGO_URI);
+  }
+} else {
+  console.log('🔍 .env variables already loaded by external bootstrap');
+}
+
+import express from "express";
+import cors from "cors";
 import fs from "fs";
 import cookieParser from "cookie-parser";
 import jwt from "jsonwebtoken";
 import { createServer } from "http";
-import connectDB from "./config/db.js";
-import { fileURLToPath } from "url";
-import { dirname } from "path";
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-dotenv.config();
+
 const app = express();
 const server = createServer(app);
 let io = null;
@@ -320,7 +342,25 @@ process.on('SIGINT', () => {
     process.exit(0);
   });
 });
-const PORT = process.env.PORT || 5000;
+
+const DEFAULT_PORT = parseInt(process.env.PORT, 10) || 5000;
+let PORT = DEFAULT_PORT;
+
+server.on('error', (error) => {
+  if (error.code === 'EADDRINUSE') {
+    console.error(`❌ Port ${PORT} is already in use.`);
+    if (PORT === DEFAULT_PORT) {
+      const fallbackPort = DEFAULT_PORT + 1;
+      console.log(`🔁 Attempting to start on port ${fallbackPort} instead...`);
+      PORT = fallbackPort;
+      server.listen(PORT);
+      return;
+    }
+    console.error(`❌ Failed to bind to fallback port ${PORT}. Please stop the process using this port or set a different PORT.`);
+    process.exit(1);
+  }
+  console.error('❌ Server error:', error);
+});
 
 server.listen(PORT, () => {
   console.log(`🚀 VIMS Server running on port ${PORT}`);
